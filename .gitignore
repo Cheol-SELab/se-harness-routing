@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/.gitattributes
+!/*.py
+!/*.md
+!/checksums.json
+!/tasks/
+!/tasks/sample-tasks.jsonl
+!/data/
+!/data/*.json
+!/.github/
+!/.github/workflows/
+!/.github/workflows/check.yml
+!/LICENSE

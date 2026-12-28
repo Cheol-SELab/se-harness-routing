@@ -1,0 +1,2882 @@
+[
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.012653
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0086266
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.013659899999999999
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.022676
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0227497
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.015173200000000001
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.03485
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.03312
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.03304
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.03304
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.02972
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.02921
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0575
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.05568
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06038
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.04822
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.04894
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.05034
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0017086
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0049382
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0045149
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0014989
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0021209
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0024129
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.022902
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.041152
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.030482
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.017418
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.020448
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.021928
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.09521
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.11471
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.12021
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.07454
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07564
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-FLASHLIGHT",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.07629
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0131611
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0133998
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0132614
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0108813
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0197058
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0067051
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.026606
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.027276
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.027496
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.027146
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.025066
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.026076
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.061672
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.052332
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.066872
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.052252
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.052292
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.049812
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0036071
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0019263
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0020793
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0022796
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0021606
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0019481
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.029296
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.025726
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.026356
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.011072
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.011042
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.011602
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.16513
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.13668
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.15168
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.05836
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.06246
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.05651
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0050455
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0036192
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0034051
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0145745
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0039137
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0034842
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.023648
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.028208
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.028708
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.022758
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.022538
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.019848
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.043756
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.044076
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.059856
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.042216
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.040236
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.038676
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0022008
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0018113
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0030633
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020686
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0021555999999999997
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0020380999999999997
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.019936
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.020436
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.016626
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.008472
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.009792
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.009962
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.10893
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.10193
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.11083
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.05281
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.04561
+  },
+  {
+    "task_id": "GT-COMB-DEV-CAMERA-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.04916
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0138954
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0138954
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0138954
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.02313
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.02313
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.02313
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.037608
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.038138
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.041928
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.040408
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.037808
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.037388
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.082096
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.079176
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.083316
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.079216
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.073676
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.075796
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0021964000000000003
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0014914000000000001
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0022154
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0022377
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0021217
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0020677
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.024178
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.022568
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.036348
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.021814
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.015784
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.017614
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.10594
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.13089
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.12619
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.09257
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.09422
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-PACKET",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.11672
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0138569
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.011206200000000001
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.013818
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0214009
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.023033400000000002
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.023001
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03339
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.04127
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03885
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.03539
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.03523
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03417
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.06254
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.06504
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06954
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.06012
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.06112
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.05752
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0019124
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0027114
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0025469
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020922
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0020007000000000002
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0021136999999999996
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.027948
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.022198
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.025058
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.017864
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.016444
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.016394
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.12999
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.12349
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.12989
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.08587
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.11517
+  },
+  {
+    "task_id": "GT-COMB-DEV-FLASHLIGHT-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.11092
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0129561
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.013594799999999999
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0127704
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0227082
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0230302
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.017857599999999998
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.037526
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.034076
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.037896
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.035986
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.030256
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.033306
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.073092
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.064272
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.062752
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.059092
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.055732
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.061992
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0019925999999999998
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0021661
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0017450999999999999
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0022134
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0022529
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0021474000000000003
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.019682
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.023362
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.020382
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.012278
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.012368
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.012948
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.10541
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.11836
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.12356
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.06264
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.06359
+  },
+  {
+    "task_id": "GT-COMB-DEV-PACKET-DEV-HSUV-REQUIREMENTS",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06009
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0012072
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0047789
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0011317
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0077949
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0074382
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0074155
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.010774
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.011154
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.010384
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.009344
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.009734
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.009264
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.024288
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.024148
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.021608
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.017208
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.014728
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.015208
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0016132
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0015302
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0024571999999999997
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0021615
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0014005
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.001316
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.021884
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.014374
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.005484
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.00499
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.00444
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.00602
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.06497
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07392
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06892
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0259
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0225
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0194
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.002055
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0019035
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.002165
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.002108
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.011183299999999998
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0019795
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.02434
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02297
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0235
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0245
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0256
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.02548
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.04292
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0416
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0411
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0377
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0363
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03574
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0022078
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0019713
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0012458
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0018230999999999998
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0018380999999999998
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0018811
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.020056
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.020096
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.017756
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.014452
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.012352
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.019742
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.11568
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.09848
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.09798
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.07601
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07701
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06341
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0017195
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0034203000000000002
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.004013
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0040491
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.008456100000000001
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0018985
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.01819
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01934
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01934
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.01859
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02001
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.019
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.03598
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.04192
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.04252
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03596
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0347
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03464
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0011868
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0022563
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0014678
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0019111
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0011860999999999998
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0012365999999999998
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.011716
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.018886
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.015166
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.006492
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.007622
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.007012
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.11268
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.11913
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.04458
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03396
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.03356
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03536
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020898
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0019722999999999997
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0011615
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0038655
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0085343
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0018288
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01418
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01483
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02021
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0131
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01306
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01493
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0259
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02676
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02572
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02104
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02184
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0228
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020499
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0033194
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0011759000000000001
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0015207
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0017762000000000001
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0014067
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.016828
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.017808
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.015118
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.006664
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.007634
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.006084
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.09019
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.08949
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06894
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02862
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.03017
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-reordered",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02727
+  }
+]

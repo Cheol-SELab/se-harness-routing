@@ -1,0 +1,80 @@
+{
+  "requirements-gen": {
+    "downstream_rework_usd": 5.0,
+    "estimates": {
+      "anthropic-cheap|generic-harness": {
+        "alpha": 11.0,
+        "beta": 15.0,
+        "cost_ema": 0.004718870833333334,
+        "n": 24
+      },
+      "anthropic-cheap|req-harness": {
+        "alpha": 9.0,
+        "beta": 17.0,
+        "cost_ema": 0.0024946166666666666,
+        "n": 24
+      },
+      "anthropic-frontier|generic-harness": {
+        "alpha": 25.0,
+        "beta": 1.0,
+        "cost_ema": 0.025946,
+        "n": 24
+      },
+      "anthropic-frontier|req-harness": {
+        "alpha": 25.0,
+        "beta": 1.0,
+        "cost_ema": 0.0351985,
+        "n": 24
+      },
+      "anthropic-mid|generic-harness": {
+        "alpha": 21.0,
+        "beta": 5.0,
+        "cost_ema": 0.01581675,
+        "n": 24
+      },
+      "anthropic-mid|req-harness": {
+        "alpha": 22.0,
+        "beta": 4.0,
+        "cost_ema": 0.017828,
+        "n": 24
+      },
+      "openai-cheap|generic-harness": {
+        "alpha": 12.0,
+        "beta": 14.0,
+        "cost_ema": 0.0016372833333333334,
+        "n": 24
+      },
+      "openai-cheap|req-harness": {
+        "alpha": 15.0,
+        "beta": 11.0,
+        "cost_ema": 0.0021369,
+        "n": 24
+      },
+      "openai-frontier|generic-harness": {
+        "alpha": 25.0,
+        "beta": 1.0,
+        "cost_ema": 0.03824916666666667,
+        "n": 24
+      },
+      "openai-frontier|req-harness": {
+        "alpha": 25.0,
+        "beta": 1.0,
+        "cost_ema": 0.07053375,
+        "n": 24
+      },
+      "openai-mid|generic-harness": {
+        "alpha": 25.0,
+        "beta": 1.0,
+        "cost_ema": 0.007670666666666667,
+        "n": 24
+      },
+      "openai-mid|req-harness": {
+        "alpha": 25.0,
+        "beta": 1.0,
+        "cost_ema": 0.015512166666666667,
+        "n": 24
+      }
+    },
+    "tau": 0.5
+  }
+}

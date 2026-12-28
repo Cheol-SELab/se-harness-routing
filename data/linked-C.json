@@ -1,0 +1,440 @@
+{
+  "up": [
+    [
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "openai-cheap",
+        "attempt": 1,
+        "cost_usd": 0.0007532000000000001
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "openai-cheap",
+        "attempt": 2,
+        "cost_usd": 0.0009358999999999999
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "openai-cheap",
+        "attempt": 3,
+        "cost_usd": 0.0024435999999999998
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "anthropic-mid",
+        "attempt": 1,
+        "cost_usd": 0.030976
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "anthropic-mid",
+        "attempt": 2,
+        "cost_usd": 0.030726
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "anthropic-mid",
+        "attempt": 3,
+        "cost_usd": 0.031256
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "anthropic-frontier",
+        "attempt": 1,
+        "cost_usd": 0.051932
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "anthropic-frontier",
+        "attempt": 2,
+        "cost_usd": 0.051232
+      },
+      {
+        "task_id": "REQ-IMPL-MEETING-ROOM",
+        "model": "anthropic-frontier",
+        "attempt": 3,
+        "cost_usd": 0.050512
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "openai-cheap",
+        "attempt": 1,
+        "cost_usd": 0.0007435
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "openai-cheap",
+        "attempt": 2,
+        "cost_usd": 0.000886
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "openai-cheap",
+        "attempt": 3,
+        "cost_usd": 0.000773
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "anthropic-mid",
+        "attempt": 1,
+        "cost_usd": 0.025472
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "anthropic-mid",
+        "attempt": 2,
+        "cost_usd": 0.034902
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "anthropic-mid",
+        "attempt": 3,
+        "cost_usd": 0.031502
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "anthropic-frontier",
+        "attempt": 1,
+        "cost_usd": 0.061204
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "anthropic-frontier",
+        "attempt": 2,
+        "cost_usd": 0.057244
+      },
+      {
+        "task_id": "REQ-IMPL-PRORATE",
+        "model": "anthropic-frontier",
+        "attempt": 3,
+        "cost_usd": 0.054044
+      }
+    ]
+  ],
+  "down": [
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a1",
+      "attempt": 1,
+      "cost_usd": 0.005992,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a1",
+      "attempt": 2,
+      "cost_usd": 0.006392,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a1",
+      "attempt": 3,
+      "cost_usd": 0.006152,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a2",
+      "attempt": 1,
+      "cost_usd": 0.004292,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a2",
+      "attempt": 2,
+      "cost_usd": 0.004792,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a2",
+      "attempt": 3,
+      "cost_usd": 0.004232,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a3",
+      "attempt": 1,
+      "cost_usd": 0.0022,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a3",
+      "attempt": 2,
+      "cost_usd": 0.00188,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-openai-cheap-a3",
+      "attempt": 3,
+      "cost_usd": 0.0023,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a1",
+      "attempt": 1,
+      "cost_usd": 0.005074,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a1",
+      "attempt": 2,
+      "cost_usd": 0.005184,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a1",
+      "attempt": 3,
+      "cost_usd": 0.005304,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a2",
+      "attempt": 1,
+      "cost_usd": 0.005112,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a2",
+      "attempt": 2,
+      "cost_usd": 0.004992,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a2",
+      "attempt": 3,
+      "cost_usd": 0.004912,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a3",
+      "attempt": 1,
+      "cost_usd": 0.005626,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a3",
+      "attempt": 2,
+      "cost_usd": 0.005926,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-mid-a3",
+      "attempt": 3,
+      "cost_usd": 0.005526,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a1",
+      "attempt": 1,
+      "cost_usd": 0.005554,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a1",
+      "attempt": 2,
+      "cost_usd": 0.005814,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a1",
+      "attempt": 3,
+      "cost_usd": 0.005174,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a2",
+      "attempt": 1,
+      "cost_usd": 0.004836,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a2",
+      "attempt": 2,
+      "cost_usd": 0.005026,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a2",
+      "attempt": 3,
+      "cost_usd": 0.004686,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a3",
+      "attempt": 1,
+      "cost_usd": 0.004926,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a3",
+      "attempt": 2,
+      "cost_usd": 0.005056,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-MEETING-ROOM-anthropic-frontier-a3",
+      "attempt": 3,
+      "cost_usd": 0.004616,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a1",
+      "attempt": 1,
+      "cost_usd": 0.008556,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a1",
+      "attempt": 2,
+      "cost_usd": 0.013826,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a1",
+      "attempt": 3,
+      "cost_usd": 0.013166,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a2",
+      "attempt": 1,
+      "cost_usd": 0.010346,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a2",
+      "attempt": 2,
+      "cost_usd": 0.010466,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a2",
+      "attempt": 3,
+      "cost_usd": 0.009316,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a3",
+      "attempt": 1,
+      "cost_usd": 0.009424,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a3",
+      "attempt": 2,
+      "cost_usd": 0.009194,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-openai-cheap-a3",
+      "attempt": 3,
+      "cost_usd": 0.008444,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a1",
+      "attempt": 1,
+      "cost_usd": 0.008452,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a1",
+      "attempt": 2,
+      "cost_usd": 0.008882,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a1",
+      "attempt": 3,
+      "cost_usd": 0.008992,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a2",
+      "attempt": 1,
+      "cost_usd": 0.01203,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a2",
+      "attempt": 2,
+      "cost_usd": 0.00928,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a2",
+      "attempt": 3,
+      "cost_usd": 0.00933,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a3",
+      "attempt": 1,
+      "cost_usd": 0.009006,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a3",
+      "attempt": 2,
+      "cost_usd": 0.008706,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-mid-a3",
+      "attempt": 3,
+      "cost_usd": 0.011056,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a1",
+      "attempt": 1,
+      "cost_usd": 0.01248,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a1",
+      "attempt": 2,
+      "cost_usd": 0.01494,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a1",
+      "attempt": 3,
+      "cost_usd": 0.01171,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a2",
+      "attempt": 1,
+      "cost_usd": 0.012558,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a2",
+      "attempt": 2,
+      "cost_usd": 0.012428,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a2",
+      "attempt": 3,
+      "cost_usd": 0.011818,
+      "verified": false
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a3",
+      "attempt": 1,
+      "cost_usd": 0.012876,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a3",
+      "attempt": 2,
+      "cost_usd": 0.012666,
+      "verified": true
+    },
+    {
+      "task_id": "CODE-IMPL-IMPL-PRORATE-anthropic-frontier-a3",
+      "attempt": 3,
+      "cost_usd": 0.012866,
+      "verified": true
+    }
+  ]
+}

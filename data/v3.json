@@ -1,0 +1,2306 @@
+[
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0023691999999999997
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.004594
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.001054
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0009445
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0063025
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.000867
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01034
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01114
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01197
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.00382
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.00382
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.00382
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02184
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0247
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.05186
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01614
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01358
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01474
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0012732
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0014977
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0011482
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0015645
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0017965
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.00162
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.011244
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.012554
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.014534
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.00529
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0048
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.00558
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.06132
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07372
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06402
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0261
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.026
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02475
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0011537000000000001
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0022678000000000004
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0015106
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0080562
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0076711
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0075172
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.010504
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.010424
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.011354
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.008944
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.009324
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.009694
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.021308
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.034108
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.022608
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.015908
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.015688
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.016308
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0019062
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0016857
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0010742
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.001533
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.001965
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.00179
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.006404
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.012234
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.016834
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.00526
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.00475
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.00648
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.07152
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.06282
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03162
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02535
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0255
+  },
+  {
+    "task_id": "GT-DEV-CAMERA-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02405
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020656
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0035695
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0080543
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0074586999999999995
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0019221
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0040926
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.025932
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.022962
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.025782
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.021202
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.019962
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.027052
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.042164
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.042104
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.043384
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.033724
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.035364
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.034044
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0018238
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0014058
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0016623
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0017046
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0017296
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0020116
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.028346
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.010446
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.014476
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.011022
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.016982
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.012922
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.06903
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07513
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.05983
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.05946
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07311
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.07056
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.005260399999999999
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0016695
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0015185
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0029199
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0030335
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0031836
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.02696
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02279
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02344
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.02936
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.02424
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02647
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03868
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.04066
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.04124
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03458
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0349
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0353
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020147999999999998
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0085427
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0015628
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020266
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0014865999999999998
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0023936
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.017006
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.014026
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.020986
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.010642
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.008772
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.011422
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.07863
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07673
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.09708
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.04521
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.07546
+  },
+  {
+    "task_id": "GT-DEV-FLASHLIGHT-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.05241
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0015709
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0017444000000000001
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0017229
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0012844
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0115835
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.002698
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.019148
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.018628
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.018368
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.017758
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.016318
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.016438
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.043636
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.039096
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.040296
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.036436
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.034456
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.033756
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.003278
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.001299
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.002265
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0012938
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0014533
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0014388
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01076
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01863
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02149
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.006486
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.006646
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.006576
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03965
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.09525
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.05565
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03418
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.03338
+  },
+  {
+    "task_id": "GT-DEV-PACKET-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03103
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0015595
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0017175
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0016225
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0014985
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0140304
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.008298
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02092
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01874
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0204
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01821
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01664
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01824
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.04632
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.04694
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.04378
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03368
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.03222
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02852
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0020193
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0013963
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0013568
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0014135999999999999
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0017471
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0015061
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.019606
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.015136
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.015166
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.007502
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.006572
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.007612
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.06983
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.08793
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.04213
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03381
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.03486
+  },
+  {
+    "task_id": "GT-DEV-PACKET-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.03711
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.001223
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0063954
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.001208
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0035918
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.001226
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0011445
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01814
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01613
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01742
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01383
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01552
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01306
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02898
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.026
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0236
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01802
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0222
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02386
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.0037826
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.001766
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.001819
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0012128
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0017377999999999998
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0013622999999999999
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01453
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01602
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01411
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.005346
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.005336
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.006346
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.07525
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.0748
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0962
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03258
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02823
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-direct",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02863
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0010225
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0012305
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0037665999999999997
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0016588
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.009381700000000001
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.0028884
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01592
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01488
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01558
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.01633
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.01302
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01653
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02966
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02682
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02498
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.02
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.02034
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "anthropic-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.01894
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0020419
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0022594
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-cheap",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0024049
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": false,
+    "cost_usd": 0.0012737
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": false,
+    "cost_usd": 0.0012977
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-cheap",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": false,
+    "cost_usd": 0.0019362000000000001
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.016728
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.016448
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-mid",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.014578
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.008394
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.006794
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-mid",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.006564
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.08664
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.08259
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-frontier",
+    "harness": "req-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.06544
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 1,
+    "verified": true,
+    "cost_usd": 0.03532
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 2,
+    "verified": true,
+    "cost_usd": 0.03107
+  },
+  {
+    "task_id": "GT-DEV-HSUV-REQUIREMENTS-section-separated",
+    "model": "openai-frontier",
+    "harness": "generic-harness",
+    "attempt": 3,
+    "verified": true,
+    "cost_usd": 0.02982
+  }
+]
